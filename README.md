@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# UniMate Frontend 💻
 
-## Getting Started
+Frontend interface for the UniMate AI-powered University Assistant
 
-First, run the development server:
+---
+
+## 📌 Overview
+
+This is the frontend of **UniMate**, a chatbot-based system that helps students access university information like attendance, results, faculty location, and more through a simple chat interface.
+
+It communicates with a FastAPI backend to fetch real-time data.
+
+---
+
+## ⚙️ Tech Stack
+
+- **Next.js**
+- **React**
+- **JavaScript**
+- REST API integration
+
+---
+
+## 🚀 Features
+
+- 💬 Chat-based interface
+- 📊 View attendance (OTP-based)
+- 📚 Subject-wise attendance
+- 📈 View results
+- 🏫 Free classroom detection
+- 👨‍🏫 Faculty tracking
+- 📅 Holiday information
+
+---
+
+## 🛠️ Setup Instructions
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ISAAC3shaze/FRONTEND-UNIMATE.git
+cd FRONTEND-UNIMATE
+```
+
+---
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+---
+
+### 3. Configure environment
+
+Create a `.env.local` file:
+
+```env
+NEXT_PUBLIC_API_URL=http://127.0.0.1:8000
+```
+
+---
+
+### 4. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open in browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🔗 Backend Repository
 
-To learn more about Next.js, take a look at the following resources:
+👉 https://github.com/ISAAC3shaze/unimate
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Project Structure
 
-## Deploy on Vercel
+```
+frontend/
+│
+├── app/                # Pages & routing
+├── components/         # UI components
+├── public/             # Static assets
+├── styles/             # Styling
+│
+├── package.json
+└── README.md
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## ⚠️ Notes
+
+- Backend must be running before using the frontend
+- Make sure API URL is correctly set in `.env.local`
+- Uses REST APIs to communicate with backend
+
+---
+
+## 🚀 Future Improvements
+
+- 🤖 LLM-based conversational interface
+- 🎨 UI/UX enhancements
+- 📱 Mobile responsiveness
+- 🔔 Notifications & alerts
+
+---
+
+## 👨‍💻 Author
+
+**Isaac**
+
+---
+
+## ⭐ If you like this project, give it a star!
